@@ -19190,3 +19190,62 @@ João Pessoa → Fort Lauderdale 29/12: R$ 4.206 -> R$ 4.063
 [28/11 22:06:09] JPA-FLL_2027-01-01: R$ 7.604 (14 s)
 [28/11 22:06:10] Buscas terminadas em 5 min
 [28/11 22:06:11] Fim da rodada: ok, 56/56 buscas. Mais barato só ida: R$ 3.299 João Pessoa → Miami 31/12
+[29/11 00:00:37] Início da rodada (56 buscas: 28 principais + 28 extras, bloco 2 de 3, 4 ao mesmo tempo)
+[29/11 00:01:00] NAT-MCO_2026-12-28: R$ 4.245 (16 s)
+[29/11 00:01:26] NAT-MCO_2026-12-27: R$ 4.721 (45 s)
+[29/11 00:01:27] NAT-MCO_2026-12-26: R$ 7.305 (49 s)
+[29/11 00:02:02] NAT-MCO_2026-12-30: R$ 4.721 (60 s)
+[29/11 00:02:05] NAT-MCO_2026-12-29: R$ 4.777 (78 s)
+[29/11 00:02:29] NAT-MCO_2026-12-31: R$ 4.245 (60 s)
+[29/11 00:02:30] NAT-MCO_2027-01-01: R$ 8.707 (60 s)
+[29/11 00:02:46] NAT-MIA_2026-12-26: sem resultado
+[29/11 00:02:49] NAT-MIA_2026-12-27: sem resultado
+[29/11 00:03:14] NAT-MIA_2026-12-29: sem resultado
+[29/11 00:03:29] NAT-MIA_2026-12-30: sem resultado
+[29/11 00:03:33] NAT-MIA_2026-12-31: sem resultado
+[29/11 00:03:53] NAT-MIA_2026-12-28: R$ 4.855 (60 s)
+[29/11 00:03:57] NAT-MIA_2027-01-01: sem resultado
+[29/11 00:04:12] NAT-TPA_2026-12-26: sem resultado
+[29/11 00:04:15] NAT-TPA_2026-12-27: sem resultado
+[29/11 00:04:36] NAT-TPA_2026-12-28: sem resultado
+[29/11 00:04:40] NAT-TPA_2026-12-29: sem resultado
+[29/11 00:04:54] NAT-TPA_2026-12-30: sem resultado
+[29/11 00:04:59] NAT-TPA_2026-12-31: sem resultado
+[29/11 00:05:19] NAT-TPA_2027-01-01: sem resultado
+[29/11 00:05:23] NAT-FLL_2026-12-26: sem resultado
+[29/11 00:05:42] NAT-FLL_2026-12-28: sem resultado
+[29/11 00:05:57] NAT-FLL_2026-12-29: R$ 5.021 (14 s)
+[29/11 00:06:16] NAT-FLL_2026-12-27: R$ 4.949 (60 s)
+[29/11 00:06:27] NAT-FLL_2026-12-30: R$ 5.021 (60 s)
+[29/11 00:06:40] NAT-FLL_2027-01-01: sem resultado
+[29/11 00:06:59] REC-MCO_2026-12-27: R$ 5.621 (29 s)
+[29/11 00:07:05] NAT-FLL_2026-12-31: R$ 5.021 (60 s)
+[29/11 00:07:24] REC-MCO_2026-12-30: R$ 4.113 (17 s)
+[29/11 00:07:49] REC-MCO_2026-12-26: R$ 4.717 (92 s)
+[29/11 00:08:03] REC-MCO_2026-12-28: R$ 4.135 (60 s)
+[29/11 00:08:23] REC-MCO_2026-12-29: R$ 4.135 (60 s)
+[29/11 00:08:27] REC-MCO_2026-12-31: R$ 4.113 (60 s)
+[29/11 00:08:32] REC-MCO_2027-01-01: sem resultado
+[29/11 00:08:46] REC-MIA_2026-12-26: sem resultado
+[29/11 00:09:07] REC-MIA_2026-12-27: sem resultado
+[29/11 00:09:10] REC-MIA_2026-12-28: sem resultado
+[29/11 00:09:14] REC-MIA_2026-12-29: sem resultado
+[29/11 00:09:29] REC-MIA_2026-12-30: sem resultado
+[29/11 00:09:50] REC-MIA_2026-12-31: sem resultado
+[29/11 00:10:01] REC-MIA_2027-01-01: R$ 4.819 (47 s)
+[29/11 00:10:44] REC-TPA_2026-12-29: sem resultado
+[29/11 00:10:48] REC-TPA_2026-12-26: R$ 4.668 (92 s)
+[29/11 00:10:52] REC-TPA_2026-12-28: R$ 4.668 (60 s)
+[29/11 00:11:04] REC-TPA_2026-12-27: R$ 5.056 (92 s)
+[29/11 00:11:19] REC-FLL_2026-12-26: R$ 3.908 (13 s)
+[29/11 00:11:48] REC-TPA_2026-12-30: R$ 4.668 (60 s)
+[29/11 00:11:50] REC-TPA_2026-12-31: R$ 4.668 (60 s)
+[29/11 00:11:53] REC-TPA_2027-01-01: R$ 5.698 (60 s)
+[29/11 00:12:20] REC-FLL_2026-12-27: R$ 4.468 (60 s)
+[29/11 00:12:36] REC-FLL_2026-12-30: sem resultado
+[29/11 00:12:50] REC-FLL_2026-12-28: R$ 5.992 (60 s)
+[29/11 00:12:52] REC-FLL_2026-12-29: R$ 5.138 (60 s)
+[29/11 00:13:43] REC-FLL_2026-12-31: R$ 5.138 (60 s)
+[29/11 00:14:00] REC-FLL_2027-01-01: R$ 8.664 (60 s)
+[29/11 00:14:03] Buscas terminadas em 13 min
+[29/11 00:14:03] Fim da rodada: parcial, 9/56 buscas. Mais barato só ida: R$ 3.908 Recife → Fort Lauderdale 26/12
