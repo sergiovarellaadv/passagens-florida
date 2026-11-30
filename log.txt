@@ -19966,3 +19966,13 @@ Recife → Fort Lauderdale 27/12: R$ 4.090 -> R$ 3.908
 [30/11 00:11:37] REC-FLL_2026-12-30: R$ 5.992 (79 s)
 [30/11 00:11:39] Buscas terminadas em 10 min
 [30/11 00:11:39] Fim da rodada: parcial, 40/56 buscas. Mais barato só ida: R$ 3.908 Recife → Fort Lauderdale 26/12
+[30/11 02:00:59] Início da rodada (56 buscas: 28 principais + 28 extras, bloco 3 de 3, 4 ao mesmo tempo)
+[30/11 02:01:28] NAT-MCO_2026-12-27: R$ 4.395 (22 s)
+[30/11 02:01:28] NAT-MCO_2026-12-29: R$ 4.721 (16 s)
+[30/11 02:01:37] Verificação anti-robô do Google. Rodada interrompida.
+[30/11 02:01:43] NAT-MCO_2026-12-26: sem resultado
+[30/11 02:01:56] Verificação anti-robô do Google. Rodada interrompida.
+[30/11 02:01:57] NAT-MCO_2026-12-30: R$ 4.721 (26 s)
+[30/11 02:01:59] Buscas terminadas em 1 min
+[30/11 02:01:59] Fim da rodada: bloqueado, 3/56 buscas. Mais barato só ida: R$ 4.395 Natal → Orlando 27/12
+[30/11 02:01:59] AVISO: Google pediu verificação | Rode abrir_navegador.bat, resolva a verificação na janela e feche-a. As próximas rodadas voltam ao normal.
