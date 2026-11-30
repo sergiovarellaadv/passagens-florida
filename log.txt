@@ -20212,3 +20212,62 @@ Recife → Fort Lauderdale 27/12: R$ 4.090 -> R$ 3.908
 [30/11 10:13:26] JPA-FLL_2026-12-31: R$ 6.152 (77 s)
 [30/11 10:13:27] Buscas terminadas em 12 min
 [30/11 10:13:27] Fim da rodada: parcial, 14/56 buscas. Mais barato só ida: R$ 4.063 João Pessoa → Fort Lauderdale 29/12
+[30/11 12:00:55] Início da rodada (56 buscas: 28 principais + 28 extras, bloco 2 de 3, 4 ao mesmo tempo)
+[30/11 12:01:38] NAT-MCO_2026-12-26: sem resultado
+[30/11 12:01:44] NAT-MCO_2026-12-28: sem resultado
+[30/11 12:01:47] NAT-MCO_2026-12-29: sem resultado
+[30/11 12:02:21] NAT-MCO_2026-12-27: R$ 4.395 (60 s)
+[30/11 12:02:21] NAT-MCO_2026-12-30: sem resultado
+[30/11 12:02:28] NAT-MCO_2026-12-31: sem resultado
+[30/11 12:02:30] NAT-MCO_2027-01-01: sem resultado
+[30/11 12:03:04] NAT-MIA_2026-12-26: sem resultado
+[30/11 12:03:05] NAT-MIA_2026-12-27: sem resultado
+[30/11 12:03:11] NAT-MIA_2026-12-28: sem resultado
+[30/11 12:03:13] NAT-MIA_2026-12-29: sem resultado
+[30/11 12:03:47] NAT-MIA_2026-12-30: sem resultado
+[30/11 12:03:48] NAT-MIA_2026-12-31: sem resultado
+[30/11 12:03:56] NAT-MIA_2027-01-01: sem resultado
+[30/11 12:03:58] NAT-TPA_2026-12-26: sem resultado
+[30/11 12:04:32] NAT-TPA_2026-12-28: sem resultado
+[30/11 12:04:32] NAT-TPA_2026-12-27: sem resultado
+[30/11 12:04:39] NAT-TPA_2026-12-29: sem resultado
+[30/11 12:04:42] NAT-TPA_2026-12-30: sem resultado
+[30/11 12:05:16] NAT-TPA_2026-12-31: sem resultado
+[30/11 12:05:17] NAT-TPA_2027-01-01: sem resultado
+[30/11 12:05:23] NAT-FLL_2026-12-26: sem resultado
+[30/11 12:05:26] NAT-FLL_2026-12-27: sem resultado
+[30/11 12:06:00] NAT-FLL_2026-12-28: sem resultado
+[30/11 12:06:02] NAT-FLL_2026-12-29: sem resultado
+[30/11 12:06:07] NAT-FLL_2026-12-30: sem resultado
+[30/11 12:06:10] NAT-FLL_2026-12-31: sem resultado
+[30/11 12:06:44] NAT-FLL_2027-01-01: sem resultado
+[30/11 12:06:47] REC-MCO_2026-12-26: sem resultado
+[30/11 12:06:50] REC-MCO_2026-12-27: sem resultado
+[30/11 12:06:54] REC-MCO_2026-12-28: sem resultado
+[30/11 12:07:31] REC-MCO_2026-12-30: sem resultado
+[30/11 12:07:34] REC-MCO_2026-12-31: sem resultado
+[30/11 12:07:38] REC-MCO_2027-01-01: sem resultado
+[30/11 12:08:08] REC-MCO_2026-12-29: R$ 4.612 (60 s)
+[30/11 12:08:14] REC-MIA_2026-12-26: sem resultado
+[30/11 12:08:18] REC-MIA_2026-12-27: sem resultado
+[30/11 12:08:21] REC-MIA_2026-12-28: sem resultado
+[30/11 12:08:52] REC-MIA_2026-12-29: sem resultado
+[30/11 12:08:57] REC-MIA_2026-12-30: sem resultado
+[30/11 12:09:01] REC-MIA_2026-12-31: sem resultado
+[30/11 12:09:05] REC-MIA_2027-01-01: sem resultado
+[30/11 12:09:36] REC-TPA_2026-12-26: sem resultado
+[30/11 12:09:40] REC-TPA_2026-12-27: sem resultado
+[30/11 12:09:45] REC-TPA_2026-12-28: sem resultado
+[30/11 12:09:50] REC-TPA_2026-12-29: sem resultado
+[30/11 12:10:19] REC-TPA_2026-12-30: sem resultado
+[30/11 12:10:24] REC-TPA_2026-12-31: sem resultado
+[30/11 12:10:29] REC-TPA_2027-01-01: sem resultado
+[30/11 12:10:33] REC-FLL_2026-12-26: sem resultado
+[30/11 12:11:03] REC-FLL_2026-12-27: sem resultado
+[30/11 12:11:07] REC-FLL_2026-12-28: sem resultado
+[30/11 12:11:12] REC-FLL_2026-12-29: sem resultado
+[30/11 12:11:37] REC-FLL_2026-12-30: R$ 5.138 (60 s)
+[30/11 12:11:50] REC-FLL_2027-01-01: sem resultado
+[30/11 12:12:28] REC-FLL_2026-12-31: R$ 5.138 (60 s)
+[30/11 12:12:29] Buscas terminadas em 11 min
+[30/11 12:12:29] Fim da rodada: parcial, 1/56 buscas.
