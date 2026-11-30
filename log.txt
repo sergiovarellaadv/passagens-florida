@@ -20094,3 +20094,62 @@ Recife → Fort Lauderdale 27/12: R$ 4.090 -> R$ 3.908
 [30/11 06:09:39] REC-FLL_2027-01-01: sem resultado
 [30/11 06:09:42] Buscas terminadas em 9 min
 [30/11 06:09:42] Fim da rodada: parcial, 40/56 buscas. Mais barato só ida: R$ 3.970 Natal → Miami 31/12
+[30/11 08:00:54] Início da rodada (56 buscas: 28 principais + 28 extras, bloco 3 de 3, 4 ao mesmo tempo)
+[30/11 08:01:12] NAT-MCO_2026-12-26: R$ 4.721 (15 s)
+[30/11 08:01:16] NAT-MCO_2026-12-27: R$ 4.395 (16 s)
+[30/11 08:01:18] NAT-MCO_2026-12-28: R$ 4.721 (15 s)
+[30/11 08:01:31] NAT-MCO_2026-12-30: R$ 4.721 (16 s)
+[30/11 08:01:34] NAT-MCO_2026-12-31: R$ 4.721 (15 s)
+[30/11 08:01:46] NAT-MCO_2026-12-29: sem resultado
+[30/11 08:01:53] NAT-MIA_2026-12-26: R$ 4.444 (21 s)
+[30/11 08:02:03] NAT-MCO_2027-01-01: sem resultado
+[30/11 08:02:18] NAT-MIA_2026-12-27: sem resultado
+[30/11 08:02:31] NAT-MIA_2026-12-28: sem resultado
+[30/11 08:02:46] NAT-MIA_2026-12-30: sem resultado
+[30/11 08:02:55] NAT-MIA_2026-12-29: R$ 4.691 (60 s)
+[30/11 08:03:01] NAT-MIA_2026-12-31: sem resultado
+[30/11 08:03:14] NAT-MIA_2027-01-01: sem resultado
+[30/11 08:03:30] NAT-TPA_2026-12-26: sem resultado
+[30/11 08:03:40] NAT-TPA_2026-12-27: sem resultado
+[30/11 08:03:45] NAT-TPA_2026-12-28: sem resultado
+[30/11 08:03:58] NAT-TPA_2026-12-29: sem resultado
+[30/11 08:04:13] NAT-TPA_2026-12-30: sem resultado
+[30/11 08:04:24] NAT-TPA_2026-12-31: sem resultado
+[30/11 08:04:29] NAT-TPA_2027-01-01: sem resultado
+[30/11 08:04:42] NAT-FLL_2026-12-26: sem resultado
+[30/11 08:04:57] NAT-FLL_2026-12-27: sem resultado
+[30/11 08:05:08] NAT-FLL_2026-12-28: sem resultado
+[30/11 08:05:13] NAT-FLL_2026-12-29: sem resultado
+[30/11 08:05:25] NAT-FLL_2026-12-30: sem resultado
+[30/11 08:05:40] NAT-FLL_2026-12-31: sem resultado
+[30/11 08:05:51] NAT-FLL_2027-01-01: sem resultado
+[30/11 08:05:56] FOR-MCO_2026-12-26: sem resultado
+[30/11 08:06:09] FOR-MCO_2026-12-27: sem resultado
+[30/11 08:06:24] FOR-MCO_2026-12-28: sem resultado
+[30/11 08:06:39] FOR-MCO_2026-12-30: sem resultado
+[30/11 08:06:54] FOR-MCO_2026-12-31: sem resultado
+[30/11 08:06:54] FOR-MCO_2026-12-29: R$ 4.556 (60 s)
+[30/11 08:07:08] FOR-MCO_2027-01-01: sem resultado
+[30/11 08:07:24] FOR-MIA_2026-12-26: sem resultado
+[30/11 08:07:39] FOR-MIA_2026-12-28: sem resultado
+[30/11 08:08:07] FOR-MIA_2026-12-30: sem resultado
+[30/11 08:08:11] FOR-MIA_2026-12-29: R$ 4.558 (60 s)
+[30/11 08:08:17] FOR-MIA_2026-12-27: R$ 3.641 (60 s)
+[30/11 08:08:22] FOR-MIA_2026-12-31: sem resultado
+[30/11 08:08:51] FOR-MIA_2027-01-01: sem resultado
+[30/11 08:08:54] FOR-TPA_2026-12-26: sem resultado
+[30/11 08:09:06] FOR-TPA_2026-12-28: sem resultado
+[30/11 08:09:35] FOR-TPA_2026-12-29: sem resultado
+[30/11 08:09:39] FOR-TPA_2026-12-30: sem resultado
+[30/11 08:09:42] FOR-TPA_2026-12-27: R$ 3.783 (60 s)
+[30/11 08:09:51] FOR-TPA_2026-12-31: sem resultado
+[30/11 08:10:26] FOR-FLL_2026-12-27: sem resultado
+[30/11 08:10:34] FOR-FLL_2026-12-28: sem resultado
+[30/11 08:10:43] FOR-FLL_2026-12-26: R$ 3.636 (60 s)
+[30/11 08:10:59] FOR-TPA_2027-01-01: R$ 4.419 (60 s)
+[30/11 08:11:19] FOR-FLL_2026-12-30: sem resultado
+[30/11 08:11:25] FOR-FLL_2026-12-31: sem resultado
+[30/11 08:11:30] FOR-FLL_2026-12-29: R$ 3.636 (60 s)
+[30/11 08:11:43] FOR-FLL_2027-01-01: sem resultado
+[30/11 08:11:44] Buscas terminadas em 10 min
+[30/11 08:11:45] Fim da rodada: parcial, 7/56 buscas. Mais barato só ida: R$ 4.395 Natal → Orlando 27/12
